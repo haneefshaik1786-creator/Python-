@@ -1,0 +1,26 @@
+{
+    "8683551221": {
+        "name": "Haneef",
+        "phone": "1234567890",
+        "email": "haneef@gmail.com",
+        "pin": "1234",
+        "balance": 3000.0,
+        "created_date": "2026-08-19 10:59:26",
+        "transactions": [
+            {
+                "date": "2026-08-19 10:59:26",
+                "type": "Deposit",
+                "amount": 1000.0,
+                "description": "Initial account deposit",
+                "balance": 1000.0
+            },
+            {
+                "date": "2026-08-19 11:00:27",
+                "type": "Deposit",
+                "amount": 2000.0,
+                "description": "Money deposited",
+                "balance": 3000.0
+            }
+        ]
+    }
+}
